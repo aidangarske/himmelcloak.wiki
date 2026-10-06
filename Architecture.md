@@ -78,7 +78,7 @@ copies. Treat process memory and core dumps as sensitive while the client is
 running.
 
 The source is licensed under GPL-3.0-or-later because it links GPL wolfSSL
-components. See [Licensing](Licensing.md) for details.
+components. See [Licensing](Licensing) for details.
 
 ## Test contract
 
@@ -88,4 +88,4 @@ then runs the same integration suite against both.
 Unit tests cover token validation and transport boundaries without a server.
 The live suite will grow to cover authorization-code login, WebAuthn through a
 virtual authenticator, recovery, and each new factor as those implementations
-land. See [Testing](Testing.md).
+land. See [Testing](Testing).

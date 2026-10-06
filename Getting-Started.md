@@ -30,4 +30,4 @@ created by an older shared-library build before using it with this setup.
 The test realm's user is `alice` with password `correct-horse-battery-staple`. These credentials
 are for the disposable Docker realm only.
 
-See [Testing](Testing.md) for the fixture and CI contract.
+See [Testing](Testing) for the fixture and CI contract.

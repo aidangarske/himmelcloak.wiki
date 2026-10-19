@@ -12,6 +12,7 @@ publishes the read-only wiki mirror from `docs/`.
 | [Development Plan](Development-Plan) | Core milestones, feature PRs, and CI contract |
 | [API Reference](API-Reference) | Current Rust public API |
 | [Testing](Testing) | Keycloak oracle, CI matrix, and test commands |
+| [CI](CI) | Required merge checks and runtime baseline |
 | [Project Structure](Project-Structure) | Crate and module layout |
 | [Licensing](Licensing) | Source and combined-build licensing |
 
